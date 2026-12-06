@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HMYZQC543K.kr.eunhwan.ratiocalc"],
+        "components": [
+          { "/": "/my-scales-support/share/" },
+          { "/": "/my-scales-support/share" }
+        ]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["HMYZQC543K.kr.eunhwan.ratiocalc.Clip"]
+  }
+}
